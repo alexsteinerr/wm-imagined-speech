@@ -1,0 +1,4 @@
+# Keep LF line endings in every checkout, on Windows too (the queue scripts are run by bash)
+* text=auto eol=lf
+# Data tables are stored byte for byte (Python's csv module writes CRLF)
+*.csv -text
