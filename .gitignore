@@ -1,14 +1,11 @@
-# wm-imagined-speech: the code and splits only.
-# Trained models, run outputs and the paper sources
+# trained models, run outputs, paper sources
 checkpoints/
 logs/
 paper/
-# Recordings (public on Dryad; see README.md): everything in data/ except its code, data/src/
+# recordings (see README.md)
 data/*
 !data/src/
-# Threshold-crossing cache (not used in the paper)
 cache_full/
-# Weights, caches and raw recordings
 *.pkl
 *.pth
 *.npy
@@ -26,5 +23,5 @@ cache_full/
 *.vmrk
 __pycache__/
 .DS_Store
-# Editor settings
 .vscode/
+/video
